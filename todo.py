@@ -10,3 +10,4 @@ while True:
         tasks.pop(int(input("Task num: ")) - 1)
     elif c == "4":
         break
+# add feature
