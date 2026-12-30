@@ -4,3 +4,4 @@ git commands
 new change
 main branch update
 change 1
+bug fixed
